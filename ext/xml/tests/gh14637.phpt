@@ -2,6 +2,10 @@
 GH-14637 memory leak under memory limit
 --EXTENSIONS--
 xml
+--SKIPIF--
+<?php
+if (XML_SAX_IMPL !== 'libxml') die('skip XML_OPTION_PARSE_HUGE requires libxml');
+?>
 --INI--
 memory_limit=20M
 --CREDITS--

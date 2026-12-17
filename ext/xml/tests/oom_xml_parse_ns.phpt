@@ -4,6 +4,7 @@ xml_parse() doesn't reach hard limit on namespaced attributes
 xml
 --SKIPIF--
 <?php
+if (XML_SAX_IMPL !== 'libxml') die('skip memory limit expectations are specific to libxml');
 if (!@xml_parser_create_ns()) die("skip xml_parser_create_ns() not supported");
 ?>
 --INI--

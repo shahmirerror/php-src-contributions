@@ -66,6 +66,9 @@ function select_jobs($repository, $trigger, $nightly, $labels, $php_version, $re
     $test_windows = in_array('CI: Windows', $labels, true);
 
     $jobs = [];
+    if ($nightly && $ref === 'master') {
+        $jobs['XML_EXPAT'] = true;
+    }
     if (version_compare($php_version, '8.4', '>=') && ($all_jobs || !$no_jobs || $test_alpine)) {
         $jobs['ALPINE'] = true;
     }
