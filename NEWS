@@ -10,6 +10,12 @@ PHP                                                                        NEWS
   . Fixed bug GH-26008 (per-thread zend_strtod caches leaked on thread exit).
     (David Carlier)
 
+- Date:
+  . Fixed bug GH-26032 (DateTimeZone->getTransitions() includes too-early
+    results on 32-bit platforms, which are then garbled). (Derick)
+  . Fixed bug GH-26122 (DateTimeZone::getTransitions() includes boundary
+    transitions calculated from rules). (shahmirerror)
+
 - DOM:
   . Fixed crash when reading a DTD attribute declaration through a doctype's
     childNodes. (Ilia Alshanetsky)
@@ -179,11 +185,6 @@ PHP                                                                        NEWS
     (lacatoire)
   . Fixed xml_parse_into_struct() out-of-bounds access on unbalanced end tags.
     (David Carlier)
-
-- Date:
-  . Fixed bug GH-26032 (DateTimeZone->getTransitions() includes too-early
-    results on 32-bit platforms, which are then garbled). (Derick)
-
 
 17 Dec 2026, PHP 8.4.29
 
