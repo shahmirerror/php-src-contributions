@@ -1,5 +1,9 @@
 --TEST--
 GH-14643: Segfault on empty user function.
+--SKIPIF--
+<?php
+if (getenv('SKIP_VALGRIND')) die('skip exhausting memory under Valgrind can time out');
+?>
 --FILE--
 <?php
 class Logger {

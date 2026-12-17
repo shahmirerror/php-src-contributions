@@ -63,7 +63,7 @@ Options:
 
     -m          Test for memory leaks with Valgrind (equivalent to -M memcheck).
 
-    -M <tool>   Test for errors with Valgrind tool.
+    -M <tool>   Test for errors with Valgrind tool. Both modes set SKIP_VALGRIND.
 
     -p <php>    Specify PHP executable to run.
 
@@ -646,6 +646,10 @@ function main(): void
                 die('Cannot find test file "' . $argv[$i] . '".' . PHP_EOL);
             }
         }
+    }
+
+    if ($valgrind !== null) {
+        $environment['SKIP_VALGRIND'] = 1;
     }
 
     if (!$workersExplicit && (!$selected_tests || count($test_files) > 1)) {
