@@ -200,7 +200,7 @@ hadn't seen his code).
 
 The following php_mt_...() functions are based on a C++ class MTRand by
 Richard J. Wagner. For more information see the web page at
-http://www-personal.engin.umich.edu/~wagnerr/MersenneTwister.html
+https://web.archive.org/web/20090131114830/http://www-personal.umich.edu/~wagnerr/MersenneTwister.html
 
 Mersenne Twister random number generator -- a C++ class MTRand
 Based on code by Makoto Matsumoto, Takuji Nishimura, and Shawn Cokus
