@@ -42,6 +42,8 @@ PHP                                                                        NEWS
     percent-encoded byte from 0xA0 to 0xFF. (trestoncuzzort)
 
 - FPM:
+  . Fixed bug GH-20845 (Default configuration paths contain NONE when
+    configuring without --prefix). (shahmirerror)
   . Fixed bug GH-26069 (getenv() does not find FastCGI params with
     3-character names). (Harp404)
   . Fixed bug GH-26205 (Out-of-bounds read in FPM access.format when a
