@@ -92,7 +92,7 @@ $vm_op_flags = array(
     "ZEND_VM_EXT_SRC"         => 0x0b000000,
     // unused 0x0c000000,
     "ZEND_VM_NO_CONST_CONST"  => 0x40000000,
-    "ZEND_VM_COMMUTATIVE"     => 0x80000000,
+    "ZEND_VM_COMMUTATIVE"     => 1 << 31,
 );
 
 foreach ($vm_op_flags as $name => $val) {
